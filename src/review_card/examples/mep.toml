@@ -1,0 +1,14 @@
+# A draft card. The objective paraphrases the program's own description; the review fields are
+# left for the reviewer and show up as open items.
+program = "Hollings Manufacturing Extension Partnership (MEP)"
+assistance_listing = "11.611"
+objective = "Help smaller U.S. manufacturers become more competitive and productive through extension centers in every state."
+beneficiaries = "Small and medium-sized U.S. manufacturers served by the MEP centers."
+rationale = ""
+responsible = "NIST, with the MEP centers under cooperative agreements."
+result_to_judge = ""
+comparison = ""
+decision_criteria = ""
+# Proposed by the author of this card: the end of fiscal year 2027. NIST has not set it.
+review_date = 2027-09-30
+review_note = "proposed by the card's author, not set by NIST"
