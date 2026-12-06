@@ -1,0 +1,30 @@
+REVIEW CARD: Hollings Manufacturing Extension Partnership (MEP) (Assistance Listing 11.611)
+  Objective           Help smaller U.S. manufacturers become more competitive and productive through extension centers in every state.
+  Beneficiaries       Small and medium-sized U.S. manufacturers served by the MEP centers.
+  Rationale           (empty)
+  Responsible         NIST, with the MEP centers under cooperative agreements.
+  Result to judge     (empty)
+  Comparison          (empty)
+  Decision criteria   (empty)
+  Review date         2027-09-30 (proposed by the card's author, not set by NIST)
+  Obligations by fiscal year (USAspending, prime awards, queried 2026-12-06):
+    FY2008  $61,604,666
+    FY2009  $92,628,806
+    FY2010  $105,940,826
+    FY2011  $99,424,189
+    FY2012  $104,208,756
+    FY2013  $96,304,605
+    FY2014  $103,966,406
+    FY2015  $124,320,569
+    FY2016  $107,409,475
+    FY2017  $119,404,534
+    FY2018  $120,789,228
+    FY2019  $123,875,874
+    FY2020  $171,344,512
+    FY2021  $129,882,334
+    FY2022  $127,207,857
+    FY2023  $154,995,349
+    FY2024  $145,369,859
+    FY2025  $111,830,238
+    FY2026  $119,068,154
+  Open: rationale is empty; result to judge is empty; comparison is empty; decision criteria is empty
