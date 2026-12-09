@@ -100,6 +100,8 @@ mypy
 pytest -q
 ```
 
+The same checks and the demo command run on Python 3.11 to 3.13 in GitHub Actions ([`tests.yml`](.github/workflows/tests.yml)) and in GitLab CI ([`.gitlab-ci.yml`](.gitlab-ci.yml)), so a copy of this repository on GitLab tests itself the same way.
+
 ## Status: alpha
 
 The demo prints no spending; the saved query does. Obligations are not outlays, and prime awards do not show how centers spend their funds. A card collects the questions; answering them needs evidence the card does not contain.
